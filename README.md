@@ -1,5 +1,5 @@
 # Convergence of FGMRES
-This repository contains code for reproducing the numerical results of the accompanying paper.
+This repository contains MATLAB code for reproducing the numerical results of the accompanying paper.
 
 - Runninng the script `run_sharp.m` reproduces the numerical demonstration of Section 5.1.
 - Runninng the script `run_stagnation.m` reproduces the numerical demonstration of Section 5.2.
